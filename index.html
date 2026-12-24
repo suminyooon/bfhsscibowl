@@ -704,13 +704,14 @@ footer { color: var(--ink-3); font-size: 12px; padding-block: 0 32px; }
     const pts = (DOC && DOC.points[p.id]) || {};
     const days = DOC ? DOC.days : [];
     const played = days.filter((d) => pts[d.d] != null);
-    $('#p-sc-lede').textContent = 'From the team scrim doc. Days with complete tossup counts count toward Power at half the weight of a tournament game.';
+    $('#p-sc-lede').textContent = 'From the team scrim doc. Days with complete tossup counts count toward Power at half the weight of a tournament game; buzz points come from the initials tagged in the packets.';
     if (!e && !played.length) { el.innerHTML = '<p class="empty">No team scrims in the doc for this player yet.</p>'; return; }
     const tot = played.reduce((a, d) => a + pts[d.d], 0);
-    const facts = e ? `<div class="facts two" style="margin-top:0">
+    const facts = e ? `<div class="facts" style="margin-top:0">
         <div><div class="k">Scrim power</div><div class="v">${f1(e[11])} <small>rated days only</small></div></div>
         <div><div class="k">Tossups heard</div><div class="v">${e[4]} <small>${e[3]} day${e[3] === 1 ? '' : 's'}</small></div></div>
-        <div><div class="k">Correct</div><div class="v">${e[5]} <small>${pct(e[5] / Math.max(1, e[4]))} of tossups</small></div></div>
+        <div><div class="k">Correct</div><div class="v">${e[5] + e[6]} <small>${pct((e[5] + e[6]) / Math.max(1, e[4]))} of tossups${e[6] ? `, ${e[6]} early` : ''}</small></div></div>
+        <div><div class="k">Avg buzz</div><div class="v">${e[10] == null ? '–' : '@' + pct(e[10])} <small>${e[10] == null ? 'not tagged' : 'of the question'}</small></div></div>
         <div><div class="k">Negs</div><div class="v">${e[8]} <small>${pct(e[8] / Math.max(1, e[4]))} of tossups</small></div></div>
       </div>` : '';
     const table = played.length ? `<div class="tablewrap" style="margin-top:12px"><table>
@@ -1278,13 +1279,13 @@ footer { color: var(--ink-3); font-size: 12px; padding-block: 0 32px; }
       <p class="formula">Power = 20 × (4 × celerity × chance to win a tossup − 4 × neg rate)</p>
       <p>"Chance to win a tossup" is how often the player would get a tossup in a room of typical premier players. Twenty tossups make a game. Negs (wrong interrupts) cost 4 points each.</p>
       <h3>Celerity</h3>
-      <p>Early buzzes count more. A correct buzz is worth 1 + the share of the question still unread: a buzz halfway through counts 1.5×, a buzz on the first word up to 2×, and a buzz after the question ends counts 1×. Tournaments that recorded interrupts but not buzz points give an interrupt-correct the average early value (${m.mInt}×). Games with no buzz order at all (Rice, team scrims) don't change a player's celerity.</p>
+      <p>Early buzzes count more. A correct buzz is worth 1 + the share of the question still unread: a buzz halfway through counts 1.5×, a buzz on the first word up to 2×, and a buzz after the question ends counts 1×. In the team scrims, the initials tagged in the doc's packets mark where each buzz came, so scrim buzzes count for celerity the same way. Rice recorded no buzz points, so it doesn't change a player's celerity.</p>
       <h3>Opponents count</h3>
       <p>The model rates all ${m.players.toLocaleString()} players across ${m.tours.length} tournaments (${m.tossups.toLocaleString()} tossups), not just BFHS. On each tossup, everyone on the floor races for it, so taking a tossup from a strong room counts more than from a weak one, and playing beside strong teammates isn't held against you. Only BFHS players are shown.</p>
       <h3>Rice x Berkeley Invitational</h3>
       <p>BFHS played Rice (December 2026, Houston) as "Miller". scibowl.live publishes each player's correct answers, negs and tossups heard per subject in every game, so each game is rebuilt as tossups with exactly those totals and rated like any other tournament. The other Rice teams are rated from their Rice games, plus isobowl games for the few players with matching full names. Rice stats are kept apart from online stats on player pages.</p>
       <h3>Team scrims</h3>
-      <p>The team scrim doc counts at half the weight of a tournament game. Only days that were open tossup races with a complete tossup count are rated (Days 1, 4, 5, 7 and 8); Days 2, 3 and 6 show on player pages but don't change Power. Guests and Collierville players in those scrims are rated from their own isobowl games, so a tossup taken from a strong guest counts more. The doc doesn't split every day by subject, so scrims only move overall Power. isobowl's own scrim stats aren't available (isobowl stopped publishing them in December 2026).</p>
+      <p>The team scrim doc counts at half the weight of a tournament game. Only days that were open tossup races with a complete tossup count are rated (Days 1, 4, 5, 7 and 8); Days 2, 3 and 6 show on player pages but don't change Power. Guests and Collierville players in those scrims are rated from their own isobowl games, so a tossup taken from a strong guest counts more. Buzz points come from the initials tagged in each day's packet (Day 7 had no packet, so its buzzes use each player's usual buzz point from the other days). The doc doesn't split every day by subject, so scrims only move overall Power. isobowl's own scrim stats aren't available (isobowl stopped publishing them in December 2026).</p>
       <h3>Recent games count most</h3>
       <p>Every tossup loses half its weight for each 150 days that came before the player's most recent data. Improvement shows up quickly, while one game doesn't erase a season. "Since last season" is the change in tournament power since June 30.</p>
       <h3>Small samples</h3>

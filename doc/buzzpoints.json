@@ -1,0 +1,4495 @@
+[
+{
+"section": "day8",
+"packet": "MOSFET 2025 Round 11",
+"questions": [
+{
+"type": "tossup",
+"num": 1,
+"subj": "biology",
+"words": 18,
+"marks": [
+[
+"JB",
+"x",
+0.778
+],
+[
+"MN",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 1,
+"subj": "biology",
+"words": 42,
+"marks": [
+[
+"JY",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 47,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 82,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 3,
+"subj": "chemistry",
+"words": 38,
+"marks": [
+[
+"JB",
+"x",
+0.289
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 3,
+"subj": "chemistry",
+"words": 24,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 23,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 77,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 5,
+"subj": "physics",
+"words": 28,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 5,
+"subj": "physics",
+"words": 57,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 6,
+"subj": "energy",
+"words": 44,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 6,
+"subj": "energy",
+"words": 86,
+"marks": [
+[
+"MN",
+"x",
+0.314
+],
+[
+"JY",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "biology",
+"words": 23,
+"marks": [
+[
+"MN",
+"x",
+1
+],
+[
+"JB",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "biology",
+"words": 50,
+"marks": [
+[
+"MN",
+"+",
+0.94
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 61,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 44,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 9,
+"subj": "chemistry",
+"words": 22,
+"marks": [
+[
+"JB",
+"x",
+0.818
+],
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 9,
+"subj": "chemistry",
+"words": 65,
+"marks": [
+[
+"RZ",
+"x",
+0.877
+],
+[
+"JB",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 31,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 25,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 11,
+"subj": "physics",
+"words": 30,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 11,
+"subj": "physics",
+"words": 45,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "energy",
+"words": 44,
+"marks": [
+[
+"JY",
+"x",
+0.477
+],
+[
+"MN",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "energy",
+"words": 45,
+"marks": [
+[
+"JB",
+"x",
+1
+],
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 13,
+"subj": "biology",
+"words": 33,
+"marks": [
+[
+"MN",
+"+",
+0.758
+]
+]
+},
+{
+"type": "bonus",
+"num": 13,
+"subj": "biology",
+"words": 33,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 50,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 86,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 15,
+"subj": "chemistry",
+"words": 40,
+"marks": [
+[
+"JB",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 15,
+"subj": "chemistry",
+"words": 65,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 37,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 27,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "physics",
+"words": 23,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "physics",
+"words": 28,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 18,
+"subj": "energy",
+"words": 49,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 18,
+"subj": "energy",
+"words": 36,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 19,
+"subj": "biology",
+"words": 21,
+"marks": [
+[
+"MN",
+"+",
+0.81
+]
+]
+},
+{
+"type": "bonus",
+"num": 19,
+"subj": "biology",
+"words": 25,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 45,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 50,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 21,
+"subj": "chemistry",
+"words": 22,
+"marks": [
+[
+"RZ",
+"+",
+0.727
+]
+]
+},
+{
+"type": "bonus",
+"num": 21,
+"subj": "chemistry",
+"words": 63,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 27,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 34,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 23,
+"subj": "physics",
+"words": 43,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 23,
+"subj": "physics",
+"words": 29,
+"marks": []
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 11,
+"marks": [
+[
+"JB",
+"x",
+1
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 21,
+"marks": [
+[
+"JY",
+"x",
+0.714
+],
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 16,
+"marks": [
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 13,
+"marks": [
+[
+"JB",
+"x",
+0.923
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 18,
+"marks": [
+[
+"JB",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 32,
+"marks": [
+[
+"JB",
+"x",
+1
+],
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 23,
+"marks": [
+[
+"JB",
+"+",
+0.913
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 27,
+"marks": [
+[
+"RZ",
+"+",
+0.852
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 23,
+"marks": [
+[
+"MN",
+"+",
+0.565
+]
+]
+},
+{
+"type": "tossup",
+"num": null,
+"subj": null,
+"words": 16,
+"marks": [
+[
+"JB",
+"+",
+1
+]
+]
+}
+]
+},
+{
+"section": "day6-7",
+"packet": "MOSFET 2025 Rounds 9-10",
+"questions": [
+{
+"type": "tossup",
+"num": 1,
+"subj": "biology",
+"words": 43,
+"marks": [
+[
+"TTT",
+"x",
+0.814
+],
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 1,
+"subj": "biology",
+"words": 31,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 58,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 57,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 3,
+"subj": "chemistry",
+"words": 45,
+"marks": [
+[
+"RZ",
+"x",
+0.533
+],
+[
+"IG",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 3,
+"subj": "chemistry",
+"words": 29,
+"marks": [
+[
+"RZ",
+"x",
+1
+],
+[
+"TTT",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 29,
+"marks": [
+[
+"JY",
+"x",
+1
+],
+[
+"MN",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 28,
+"marks": [
+[
+"MN",
+"x",
+1
+],
+[
+"IG",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 5,
+"subj": "physics",
+"words": 40,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 5,
+"subj": "physics",
+"words": 38,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 6,
+"subj": "energy",
+"words": 35,
+"marks": [
+[
+"RZ",
+"x",
+0.886
+],
+[
+"TTT",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 6,
+"subj": "energy",
+"words": 53,
+"marks": [
+[
+"TTT",
+"x",
+1
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "biology",
+"words": 28,
+"marks": [
+[
+"JY",
+"+",
+0.643
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "biology",
+"words": 39,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 53,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 43,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 9,
+"subj": "chemistry",
+"words": 26,
+"marks": [
+[
+"RZ",
+"+",
+0.769
+]
+]
+},
+{
+"type": "bonus",
+"num": 9,
+"subj": "chemistry",
+"words": 42,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 92,
+"marks": [
+[
+"MN",
+"x",
+1
+],
+[
+"IG",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 38,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 11,
+"subj": "physics",
+"words": 33,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 11,
+"subj": "physics",
+"words": 32,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "energy",
+"words": 48,
+"marks": [
+[
+"JY",
+"+",
+0.542
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "energy",
+"words": 72,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 13,
+"subj": "biology",
+"words": 24,
+"marks": [
+[
+"MN",
+"x",
+0.833
+],
+[
+"TTT",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 13,
+"subj": "biology",
+"words": 28,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 37,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 43,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 15,
+"subj": "chemistry",
+"words": 26,
+"marks": [
+[
+"TTT",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 15,
+"subj": "chemistry",
+"words": 73,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 22,
+"marks": [
+[
+"JY",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 70,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "physics",
+"words": 39,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "physics",
+"words": 36,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 18,
+"subj": "energy",
+"words": 56,
+"marks": [
+[
+"TTT",
+"+",
+0.857
+]
+]
+},
+{
+"type": "bonus",
+"num": 18,
+"subj": "energy",
+"words": 47,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 19,
+"subj": "biology",
+"words": 21,
+"marks": [
+[
+"JY",
+"x",
+0.714
+],
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 19,
+"subj": "biology",
+"words": 16,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 24,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 45,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 21,
+"subj": "chemistry",
+"words": 19,
+"marks": [
+[
+"TTT",
+"x",
+1
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 21,
+"subj": "chemistry",
+"words": 40,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 32,
+"marks": [
+[
+"IG",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 41,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 23,
+"subj": "physics",
+"words": 46,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 23,
+"subj": "physics",
+"words": 26,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 1,
+"subj": "biology",
+"words": 50,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 1,
+"subj": "biology",
+"words": 22,
+"marks": [
+[
+"TTT",
+"+",
+0.591
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 48,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 67,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 3,
+"subj": "chemistry",
+"words": 29,
+"marks": [
+[
+"JB",
+"x",
+0.724
+],
+[
+"RZ",
+"+",
+0.862
+]
+]
+},
+{
+"type": "bonus",
+"num": 3,
+"subj": "chemistry",
+"words": 37,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 27,
+"marks": [
+[
+"JB",
+"x",
+1
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 42,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 5,
+"subj": "physics",
+"words": 26,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 5,
+"subj": "physics",
+"words": 57,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 6,
+"subj": "energy",
+"words": 36,
+"marks": [
+[
+"JY",
+"x",
+0.75
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 6,
+"subj": "energy",
+"words": 39,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "biology",
+"words": 19,
+"marks": [
+[
+"TTT",
+"+",
+0.737
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "biology",
+"words": 41,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 31,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 14,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 9,
+"subj": "chemistry",
+"words": 28,
+"marks": [
+[
+"JB",
+"+",
+0.964
+]
+]
+},
+{
+"type": "bonus",
+"num": 9,
+"subj": "chemistry",
+"words": 26,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 40,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 81,
+"marks": [
+[
+"IG",
+"x",
+1
+],
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 11,
+"subj": "physics",
+"words": 39,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 11,
+"subj": "physics",
+"words": 49,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "energy",
+"words": 45,
+"marks": [
+[
+"RZ",
+"+",
+0.867
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "energy",
+"words": 40,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 13,
+"subj": "biology",
+"words": 23,
+"marks": [
+[
+"JY",
+"x",
+0.565
+],
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 13,
+"subj": "biology",
+"words": 74,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 42,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 39,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 15,
+"subj": "chemistry",
+"words": 54,
+"marks": [
+[
+"JB",
+"x",
+0.444
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 15,
+"subj": "chemistry",
+"words": 52,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 41,
+"marks": [
+[
+"IG",
+"+",
+0.951
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 25,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "physics",
+"words": 64,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "physics",
+"words": 66,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 18,
+"subj": "energy",
+"words": 52,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 18,
+"subj": "energy",
+"words": 46,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 19,
+"subj": "biology",
+"words": 26,
+"marks": [
+[
+"RZ",
+"x",
+0.846
+],
+[
+"TTT",
+"+",
+0.923
+]
+]
+},
+{
+"type": "bonus",
+"num": 19,
+"subj": "biology",
+"words": 19,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 67,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 80,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 21,
+"subj": "chemistry",
+"words": 19,
+"marks": [
+[
+"JB",
+"x",
+1
+],
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 21,
+"subj": "chemistry",
+"words": 41,
+"marks": [
+[
+"JB",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 30,
+"marks": [
+[
+"RZ",
+"x",
+1
+],
+[
+"JB",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 36,
+"marks": [
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 23,
+"subj": "physics",
+"words": 29,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 23,
+"subj": "physics",
+"words": 44,
+"marks": []
+}
+]
+},
+{
+"section": "day5",
+"packet": "MOSFET 2025 Round 8",
+"questions": [
+{
+"type": "tossup",
+"num": 1,
+"subj": "biology",
+"words": 27,
+"marks": [
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 1,
+"subj": "biology",
+"words": 73,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 59,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 64,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 3,
+"subj": "chemistry",
+"words": 40,
+"marks": [
+[
+"RZ",
+"+",
+0.425
+]
+]
+},
+{
+"type": "bonus",
+"num": 3,
+"subj": "chemistry",
+"words": 45,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 33,
+"marks": [
+[
+"ES",
+"+",
+0.939
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 22,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 5,
+"subj": "physics",
+"words": 27,
+"marks": [
+[
+"AV",
+"+",
+0.852
+]
+]
+},
+{
+"type": "bonus",
+"num": 5,
+"subj": "physics",
+"words": 36,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 6,
+"subj": "energy",
+"words": 40,
+"marks": [
+[
+"RZ",
+"+",
+0.85
+]
+]
+},
+{
+"type": "bonus",
+"num": 6,
+"subj": "energy",
+"words": 38,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "biology",
+"words": 35,
+"marks": [
+[
+"AV",
+"+",
+0.657
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "biology",
+"words": 31,
+"marks": [
+[
+"AV",
+"+",
+0.419
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 74,
+"marks": [
+[
+"MH",
+"x",
+0.811
+],
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 31,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 9,
+"subj": "chemistry",
+"words": 22,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 9,
+"subj": "chemistry",
+"words": 86,
+"marks": [
+[
+"RZ",
+"+",
+0.558
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 36,
+"marks": [
+[
+"AV",
+"+",
+0.722
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 58,
+"marks": [
+[
+"RZ",
+"x",
+0.621
+]
+]
+},
+{
+"type": "tossup",
+"num": 11,
+"subj": "physics",
+"words": 44,
+"marks": [
+[
+"MH",
+"x",
+0.841
+],
+[
+"MN",
+"+",
+0.886
+]
+]
+},
+{
+"type": "bonus",
+"num": 11,
+"subj": "physics",
+"words": 34,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "energy",
+"words": 44,
+"marks": [
+[
+"AKSK",
+"x",
+0.409
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "energy",
+"words": 43,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 13,
+"subj": "biology",
+"words": 32,
+"marks": [
+[
+"AV",
+"+",
+0.656
+]
+]
+},
+{
+"type": "bonus",
+"num": 13,
+"subj": "biology",
+"words": 25,
+"marks": [
+[
+"AV",
+"+",
+0.92
+]
+]
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 25,
+"marks": [
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 59,
+"marks": [
+[
+"AKSK",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 15,
+"subj": "chemistry",
+"words": 30,
+"marks": [
+[
+"AKSK",
+"+",
+0.467
+]
+]
+},
+{
+"type": "bonus",
+"num": 15,
+"subj": "chemistry",
+"words": 39,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 36,
+"marks": [
+[
+"ES",
+"+",
+0.528
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 30,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "physics",
+"words": 21,
+"marks": [
+[
+"AKSK",
+"x",
+1
+],
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "physics",
+"words": 51,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 18,
+"subj": "energy",
+"words": 35,
+"marks": [
+[
+"AV",
+"+",
+0.429
+]
+]
+},
+{
+"type": "bonus",
+"num": 18,
+"subj": "energy",
+"words": 39,
+"marks": [
+[
+"AV",
+"+",
+0.667
+]
+]
+},
+{
+"type": "tossup",
+"num": 19,
+"subj": "biology",
+"words": 21,
+"marks": [
+[
+"AV",
+"+",
+0.571
+]
+]
+},
+{
+"type": "bonus",
+"num": 19,
+"subj": "biology",
+"words": 27,
+"marks": [
+[
+"AV",
+"+",
+0.815
+]
+]
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 44,
+"marks": [
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 41,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 21,
+"subj": "chemistry",
+"words": 32,
+"marks": [
+[
+"AKSK",
+"x",
+0.875
+],
+[
+"RZ",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 21,
+"subj": "chemistry",
+"words": 47,
+"marks": [
+[
+"AKSK",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 33,
+"marks": [
+[
+"AKSK",
+"x",
+0.606
+],
+[
+"ES",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 38,
+"marks": [
+[
+"AV",
+"x",
+0.921
+],
+[
+"ES",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 23,
+"subj": "physics",
+"words": 43,
+"marks": [
+[
+"AKSK",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 23,
+"subj": "physics",
+"words": 20,
+"marks": [
+[
+"AKSK",
+"+",
+0.8
+]
+]
+}
+]
+},
+{
+"section": "day4",
+"packet": "MOSFET 2025 Round 7",
+"questions": [
+{
+"type": "tossup",
+"num": 1,
+"subj": "biology",
+"words": 24,
+"marks": [
+[
+"AV",
+"+",
+0.917
+]
+]
+},
+{
+"type": "bonus",
+"num": 1,
+"subj": "biology",
+"words": 33,
+"marks": [
+[
+"AV",
+"+",
+0.697
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 45,
+"marks": [
+[
+"MH",
+"x",
+1
+],
+[
+"AS",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 44,
+"marks": [
+[
+"MH",
+"x",
+0.955
+]
+]
+},
+{
+"type": "tossup",
+"num": 3,
+"subj": "chemistry",
+"words": 25,
+"marks": [
+[
+"AV",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 3,
+"subj": "chemistry",
+"words": 25,
+"marks": [
+[
+"Ron",
+"x",
+1
+],
+[
+"AV",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 42,
+"marks": [
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 69,
+"marks": [
+[
+"ES",
+"x",
+0.739
+],
+[
+"AV",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 5,
+"subj": "physics",
+"words": 67,
+"marks": [
+[
+"MH",
+"+",
+0.776
+]
+]
+},
+{
+"type": "bonus",
+"num": 5,
+"subj": "physics",
+"words": 60,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 6,
+"subj": "energy",
+"words": 48,
+"marks": [
+[
+"AV",
+"+",
+0.417
+]
+]
+},
+{
+"type": "bonus",
+"num": 6,
+"subj": "energy",
+"words": 41,
+"marks": [
+[
+"MN",
+"+",
+0.976
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "biology",
+"words": 31,
+"marks": [
+[
+"AV",
+"+",
+0.645
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "biology",
+"words": 20,
+"marks": [
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 46,
+"marks": [
+[
+"AV",
+"x",
+1
+],
+[
+"Ron",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 28,
+"marks": [
+[
+"ES",
+"x",
+1
+],
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 9,
+"subj": "chemistry",
+"words": 48,
+"marks": [
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 9,
+"subj": "chemistry",
+"words": 45,
+"marks": [
+[
+"Ron",
+"x",
+1
+],
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 27,
+"marks": [
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 61,
+"marks": [
+[
+"AV",
+"+",
+0.393
+]
+]
+},
+{
+"type": "tossup",
+"num": 11,
+"subj": "physics",
+"words": 37,
+"marks": [
+[
+"MH",
+"x",
+0.676
+],
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 11,
+"subj": "physics",
+"words": 26,
+"marks": [
+[
+"AV",
+"+",
+0.731
+]
+]
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "energy",
+"words": 32,
+"marks": [
+[
+"ron",
+"x",
+0.719
+],
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "energy",
+"words": 46,
+"marks": [
+[
+"Ron",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 13,
+"subj": "biology",
+"words": 26,
+"marks": [
+[
+"AV",
+"+",
+0.654
+]
+]
+},
+{
+"type": "bonus",
+"num": 13,
+"subj": "biology",
+"words": 20,
+"marks": [
+[
+"AV",
+"+",
+0.5
+]
+]
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 35,
+"marks": [
+[
+"MH",
+"x",
+1
+],
+[
+"Ron",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 50,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 15,
+"subj": "chemistry",
+"words": 31,
+"marks": [
+[
+"MN",
+"+",
+0.581
+]
+]
+},
+{
+"type": "bonus",
+"num": 15,
+"subj": "chemistry",
+"words": 70,
+"marks": [
+[
+"AV",
+"+",
+0.529
+]
+]
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 25,
+"marks": [
+[
+"ES",
+"x",
+0.72
+],
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 38,
+"marks": [
+[
+"AV",
+"x",
+1
+],
+[
+"ES",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "physics",
+"words": 33,
+"marks": [
+[
+"MH",
+"x",
+1
+],
+[
+"Ron",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "physics",
+"words": 46,
+"marks": [
+[
+"MN",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 18,
+"subj": "energy",
+"words": 40,
+"marks": [
+[
+"AV",
+"+",
+0.975
+]
+]
+},
+{
+"type": "bonus",
+"num": 18,
+"subj": "energy",
+"words": 34,
+"marks": [
+[
+"AV",
+"+",
+0.912
+]
+]
+},
+{
+"type": "tossup",
+"num": 19,
+"subj": "biology",
+"words": 26,
+"marks": [
+[
+"AV",
+"+",
+0.577
+]
+]
+},
+{
+"type": "bonus",
+"num": 19,
+"subj": "biology",
+"words": 23,
+"marks": [
+[
+"AV",
+"+",
+0.652
+]
+]
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 23,
+"marks": [
+[
+"Ron",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 39,
+"marks": [
+[
+"MH",
+"+",
+0.846
+]
+]
+},
+{
+"type": "tossup",
+"num": 21,
+"subj": "chemistry",
+"words": 38,
+"marks": [
+[
+"Ron",
+"x",
+1
+],
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 21,
+"subj": "chemistry",
+"words": 29,
+"marks": [
+[
+"Ron",
+"x",
+1
+],
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 42,
+"marks": [
+[
+"AV",
+"+",
+0.381
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 27,
+"marks": [
+[
+"ES",
+"x",
+0.889
+],
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 23,
+"subj": "physics",
+"words": 34,
+"marks": [
+[
+"Ron",
+"+",
+0.676
+]
+]
+},
+{
+"type": "bonus",
+"num": 23,
+"subj": "physics",
+"words": 51,
+"marks": [
+[
+"MH",
+"x",
+0.784
+]
+]
+}
+]
+},
+{
+"section": "extra",
+"packet": "MOSFET 2025 Round 6",
+"questions": [
+{
+"type": "tossup",
+"num": 1,
+"subj": "biology",
+"words": 31,
+"marks": [
+[
+"AV",
+"x",
+0.452
+],
+[
+"MN",
+"+",
+0.677
+]
+]
+},
+{
+"type": "bonus",
+"num": 1,
+"subj": "biology",
+"words": 29,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 18,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 30,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 3,
+"subj": "chemistry",
+"words": 30,
+"marks": [
+[
+"AKSK",
+"+",
+0.833
+]
+]
+},
+{
+"type": "bonus",
+"num": 3,
+"subj": "chemistry",
+"words": 51,
+"marks": [
+[
+"AKSK",
+"x",
+0.765
+],
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 27,
+"marks": [
+[
+"RZ",
+"x",
+0.63
+],
+[
+"AKSK",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 47,
+"marks": [
+[
+"AV",
+"+",
+0.681
+]
+]
+},
+{
+"type": "tossup",
+"num": 5,
+"subj": "physics",
+"words": 31,
+"marks": [
+[
+"AKSK",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 5,
+"subj": "physics",
+"words": 31,
+"marks": [
+[
+"RZ",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 6,
+"subj": "energy",
+"words": 46,
+"marks": [
+[
+"AV",
+"+",
+0.652
+]
+]
+},
+{
+"type": "bonus",
+"num": 6,
+"subj": "energy",
+"words": 27,
+"marks": [
+[
+"AKSK",
+"+",
+0.963
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "biology",
+"words": 26,
+"marks": [
+[
+"AV",
+"+",
+0.731
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "biology",
+"words": 25,
+"marks": [
+[
+"AV",
+"+",
+0.6
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 18,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 38,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 9,
+"subj": "chemistry",
+"words": 33,
+"marks": [
+[
+"AKSK",
+"+",
+0.939
+]
+]
+},
+{
+"type": "bonus",
+"num": 9,
+"subj": "chemistry",
+"words": 46,
+"marks": [
+[
+"AV",
+"+",
+0.696
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 26,
+"marks": [
+[
+"AKSK",
+"+",
+0.5
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 56,
+"marks": [
+[
+"MH",
+"x",
+0.893
+],
+[
+"AV",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 11,
+"subj": "physics",
+"words": 33,
+"marks": [
+[
+"AS",
+"+",
+0.515
+]
+]
+},
+{
+"type": "bonus",
+"num": 11,
+"subj": "physics",
+"words": 34,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "energy",
+"words": 39,
+"marks": [
+[
+"AKSK",
+"+",
+0.795
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "energy",
+"words": 60,
+"marks": [
+[
+"AV",
+"+",
+0.933
+]
+]
+},
+{
+"type": "tossup",
+"num": 13,
+"subj": "biology",
+"words": 36,
+"marks": [
+[
+"AV",
+"+",
+0.472
+]
+]
+},
+{
+"type": "bonus",
+"num": 13,
+"subj": "biology",
+"words": 46,
+"marks": [
+[
+"AV",
+"+",
+0.935
+]
+]
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 35,
+"marks": [
+[
+"AV",
+"+",
+0.971
+]
+]
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 34,
+"marks": []
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 28,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 15,
+"subj": "chemistry",
+"words": 20,
+"marks": [
+[
+"MH",
+"x",
+0.85
+],
+[
+"AKSK",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 15,
+"subj": "chemistry",
+"words": 83,
+"marks": [
+[
+"AS",
+"x",
+0.831
+],
+[
+"AKSK",
+"+",
+0.831
+]
+]
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 34,
+"marks": [
+[
+"AS",
+"+",
+0.971
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 33,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "physics",
+"words": 27,
+"marks": [
+[
+"AKSK",
+"+",
+0.741
+]
+]
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "physics",
+"words": 23,
+"marks": [
+[
+"AKSK",
+"+",
+0.652
+]
+]
+},
+{
+"type": "tossup",
+"num": 18,
+"subj": "energy",
+"words": 55,
+"marks": [
+[
+"AKSK",
+"+",
+0.782
+]
+]
+},
+{
+"type": "bonus",
+"num": 18,
+"subj": "energy",
+"words": 33,
+"marks": [
+[
+"AKSK",
+"+",
+0.727
+]
+]
+},
+{
+"type": "tossup",
+"num": 19,
+"subj": "biology",
+"words": 47,
+"marks": [
+[
+"AKSK",
+"+",
+0.362
+]
+]
+},
+{
+"type": "bonus",
+"num": 19,
+"subj": "biology",
+"words": 31,
+"marks": [
+[
+"AKSK",
+"x",
+1
+],
+[
+"MN",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 38,
+"marks": [
+[
+"MH",
+"+",
+0.711
+]
+]
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 52,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 21,
+"subj": "chemistry",
+"words": 18,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 21,
+"subj": "chemistry",
+"words": 54,
+"marks": []
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 48,
+"marks": [
+[
+"AV",
+"+",
+0.604
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 37,
+"marks": [
+[
+"AKSK",
+"+",
+0.919
+]
+]
+},
+{
+"type": "tossup",
+"num": 23,
+"subj": "physics",
+"words": 35,
+"marks": [
+[
+"RZ",
+"x",
+0.714
+],
+[
+"AKSK",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 23,
+"subj": "physics",
+"words": 71,
+"marks": [
+[
+"MH",
+"x",
+1
+],
+[
+"AV",
+"x",
+1
+]
+]
+}
+]
+},
+{
+"section": "day3",
+"packet": "Day 3 math duel log",
+"questions": [
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 943,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 31,
+"marks": [
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 13,
+"marks": [
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 19,
+"marks": [
+[
+"MH",
+"x",
+1
+],
+[
+"LP",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 25,
+"marks": [
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 43,
+"marks": [
+[
+"MH",
+"x",
+1
+],
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 18,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": null,
+"subj": null,
+"words": 61,
+"marks": [
+[
+"LP",
+"+",
+0.951
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 76,
+"marks": [
+[
+"MH",
+"x",
+0.421
+],
+[
+"LP",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 39,
+"marks": [
+[
+"MH",
+"x",
+0.641
+],
+[
+"LP",
+"x",
+0.641
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "math",
+"words": 68,
+"marks": [
+[
+"MH",
+"+",
+0.426
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "math",
+"words": 23,
+"marks": [
+[
+"LP",
+"+",
+0.739
+]
+]
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "math",
+"words": 34,
+"marks": [
+[
+"LP",
+"+",
+0.941
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "math",
+"words": 56,
+"marks": [
+[
+"MH",
+"x",
+0.554
+],
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "math",
+"words": 21,
+"marks": [
+[
+"MH",
+"x",
+0.81
+],
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "math",
+"words": 21,
+"marks": [
+[
+"MH",
+"+",
+0.714
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 32,
+"marks": [
+[
+"LP",
+"+",
+0.906
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 32,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "math",
+"words": 59,
+"marks": [
+[
+"LP",
+"+",
+0.746
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "math",
+"words": 44,
+"marks": [
+[
+"LP",
+"x",
+0.727
+],
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "math",
+"words": 23,
+"marks": [
+[
+"MH",
+"x",
+0.783
+],
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "math",
+"words": 51,
+"marks": [
+[
+"MH",
+"x",
+0.843
+],
+[
+"LP",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "math",
+"words": 25,
+"marks": [
+[
+"MH",
+"+",
+0.68
+]
+]
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "math",
+"words": 30,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 44,
+"marks": [
+[
+"LP",
+"+",
+0.75
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 54,
+"marks": [
+[
+"LP",
+"x",
+1
+],
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 7,
+"subj": "math",
+"words": 12,
+"marks": [
+[
+"MH",
+"+",
+0.917
+]
+]
+},
+{
+"type": "bonus",
+"num": 7,
+"subj": "math",
+"words": 43,
+"marks": [
+[
+"LP",
+"+",
+0.488
+]
+]
+},
+{
+"type": "tossup",
+"num": 12,
+"subj": "math",
+"words": 36,
+"marks": [
+[
+"LP",
+"x",
+0.861
+],
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 12,
+"subj": "math",
+"words": 63,
+"marks": [
+[
+"LP",
+"x",
+0.317
+],
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 17,
+"subj": "math",
+"words": 12,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 17,
+"subj": "math",
+"words": 31,
+"marks": [
+[
+"LP",
+"+",
+0.645
+]
+]
+}
+]
+},
+{
+"section": "day1",
+"packet": "Day 1 question log",
+"questions": [
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 20,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 14,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 42,
+"marks": [
+[
+"ES",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 39,
+"marks": [
+[
+"ES",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 21,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 20,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 32,
+"marks": [
+[
+"ES",
+"x",
+0.469
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 25,
+"marks": [
+[
+"ES",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 25,
+"marks": [
+[
+"MH",
+"+",
+0.84
+]
+]
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 17,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 40,
+"marks": [
+[
+"ES",
+"x",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 30,
+"marks": [
+[
+"ES",
+"x",
+0.767
+]
+]
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 30,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 16,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 35,
+"marks": [
+[
+"ES",
+"x",
+0.829
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 31,
+"marks": [
+[
+"ES",
+"+",
+0.613
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 17,
+"marks": [
+[
+"MH",
+"+",
+0.882
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 38,
+"marks": [
+[
+"MH",
+"+",
+0.921
+]
+]
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 22,
+"marks": []
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 39,
+"marks": [
+[
+"ES",
+"+",
+0.872
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 26,
+"marks": [
+[
+"MH",
+"+",
+0.846
+]
+]
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 37,
+"marks": [
+[
+"MH",
+"x",
+0.838
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 52,
+"marks": [
+[
+"MH",
+"+",
+0.769
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 29,
+"marks": [
+[
+"ES",
+"x",
+0.897
+]
+]
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 42,
+"marks": [
+[
+"MH",
+"+",
+0.595
+]
+]
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 23,
+"marks": [
+[
+"MH",
+"+",
+0.913
+]
+]
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 35,
+"marks": [
+[
+"ES",
+"x",
+0.543
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 34,
+"marks": [
+[
+"ES",
+"x",
+0.794
+]
+]
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 17,
+"marks": [
+[
+"MH",
+"+",
+0.824
+]
+]
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 31,
+"marks": [
+[
+"MH",
+"x",
+0.839
+]
+]
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 24,
+"marks": [
+[
+"ES",
+"+",
+0.792
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 29,
+"marks": [
+[
+"ES",
+"+",
+0.793
+]
+]
+},
+{
+"type": "tossup",
+"num": 2,
+"subj": "math",
+"words": 32,
+"marks": [
+[
+"MH",
+"+",
+0.781
+]
+]
+},
+{
+"type": "bonus",
+"num": 2,
+"subj": "math",
+"words": 28,
+"marks": [
+[
+"MH",
+"x",
+0.964
+]
+]
+},
+{
+"type": "tossup",
+"num": 4,
+"subj": "earth and space",
+"words": 37,
+"marks": [
+[
+"ES",
+"+",
+0.541
+]
+]
+},
+{
+"type": "bonus",
+"num": 4,
+"subj": "earth and space",
+"words": 38,
+"marks": [
+[
+"ES",
+"+",
+0.789
+]
+]
+},
+{
+"type": "tossup",
+"num": 8,
+"subj": "math",
+"words": 15,
+"marks": [
+[
+"MH",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 8,
+"subj": "math",
+"words": 31,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 10,
+"subj": "earth and space",
+"words": 28,
+"marks": [
+[
+"MH",
+"+",
+0.821
+]
+]
+},
+{
+"type": "bonus",
+"num": 10,
+"subj": "earth and space",
+"words": 29,
+"marks": [
+[
+"ES",
+"x",
+0.828
+],
+[
+"MH",
+"+",
+0.828
+]
+]
+},
+{
+"type": "tossup",
+"num": 14,
+"subj": "math",
+"words": 20,
+"marks": [
+[
+"MH",
+"+",
+0.95
+]
+]
+},
+{
+"type": "bonus",
+"num": 14,
+"subj": "math",
+"words": 32,
+"marks": [
+[
+"MH",
+"x",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 16,
+"subj": "earth and space",
+"words": 30,
+"marks": [
+[
+"ES",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 16,
+"subj": "earth and space",
+"words": 25,
+"marks": [
+[
+"ES",
+"+",
+1
+]
+]
+},
+{
+"type": "tossup",
+"num": 20,
+"subj": "math",
+"words": 70,
+"marks": [
+[
+"MH",
+"x",
+0.329
+]
+]
+},
+{
+"type": "bonus",
+"num": 20,
+"subj": "math",
+"words": 27,
+"marks": [
+[
+"MH",
+"+",
+0.889
+]
+]
+},
+{
+"type": "tossup",
+"num": 22,
+"subj": "earth and space",
+"words": 33,
+"marks": [
+[
+"ES",
+"+",
+1
+]
+]
+},
+{
+"type": "bonus",
+"num": 22,
+"subj": "earth and space",
+"words": 85,
+"marks": [
+[
+"ES",
+"+",
+0.765
+]
+]
+}
+]
+}
+]
