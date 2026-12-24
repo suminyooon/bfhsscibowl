@@ -1,0 +1,20 @@
+{
+  "source": "BFHS scrim doc (season tracker, Day 8 version)",
+  "days": [
+    { "d": 1, "date": "2026-12-15", "title": "The Interrupt Tax", "rated": true },
+    { "d": 2, "date": "2026-12-16", "title": "The Interrupt Tax, Part 2", "rated": false, "why": "two teams with bonuses; the doc has no tossup total" },
+    { "d": 3, "date": "2026-12-17", "title": "The Math Duel", "rated": false, "why": "math only, scored with bonuses" },
+    { "d": 4, "date": "2026-12-18", "title": "The AV Show", "rated": true },
+    { "d": 5, "date": "2026-12-19", "title": "The Bio Clinic", "rated": true },
+    { "d": 6, "date": "2026-12-20", "title": "The Neg Tax", "rated": false, "why": "the doc has no tossup total" },
+    { "d": 7, "date": "2026-12-21", "title": "The Late Surge That Came Up 28 Short", "rated": true },
+    { "d": 8, "date": "2026-12-22", "title": "The Steal Machine", "rated": true }
+  ],
+  "points": {
+    "maddox-h": { "1": 60, "2": 38, "3": 16, "4": 4, "5": 4, "7": 28 },
+    "marianne-n": { "2": 42, "4": 16, "5": 18, "6": 8, "7": 74, "8": 54 },
+    "ronald-z": { "4": 16, "5": 36, "6": 16, "7": 68, "8": 42 },
+    "elaine-s": { "1": 40, "2": -4, "4": -8, "5": 22 },
+    "arthur-s": { "4": 0 }
+  }
+}

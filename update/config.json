@@ -1,0 +1,15 @@
+{
+  "about": "BFHS site settings for update/pipeline.js. accounts = isobowl account ids; aliases = names used on scoresheets and in the scrim doc.",
+  "schoolName": "BFHS",
+  "teamPattern": "^(benjamin franklin|bfit)\\b",
+  "seasonDates": {},
+  "sheet": {},
+  "players": [
+    { "id": "maddox-h", "name": "Maddox H", "status": "cur", "grad": 2027, "level": "HS", "accounts": ["6a32096e818435dceb213264", "6a78845275c222ec3000567e"], "aliases": ["Maddox Huang", "Yizhou Huang", "MH"] },
+    { "id": "marianne-n", "name": "Marianne N", "status": "cur", "grad": 2027, "level": "HS", "accounts": ["69b882fad62d93433abbb52b", "69b88346d62d93433abbb536"], "aliases": ["Marianne Nguyen", "MN"] },
+    { "id": "ronald-z", "name": "Ronald Z", "status": "cur", "level": "HS", "accounts": ["69c747452f1a65e9f4081d77"], "aliases": ["Ronald Zheng", "RZ", "Ron"] },
+    { "id": "elaine-s", "name": "Elaine S", "status": "cur", "level": "HS", "accounts": ["6a079d20e4904c0aee04111b"], "aliases": ["Elaine Sun", "Elainne Sun", "ES"] },
+    { "id": "arthur-s", "name": "Arthur S", "status": "cur", "level": "HS", "accounts": ["69f7c028a04dfd0d3cb995b4"], "aliases": ["Arthur Stoecker", "AS"] },
+    { "id": "andrew", "name": "Andrew", "status": "cur", "level": "HS", "accounts": ["69c747e92f1a65e9f4081da9"], "aliases": ["TuffAceOus_RoCk"] }
+  ]
+}

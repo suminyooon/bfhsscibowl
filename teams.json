@@ -1,0 +1,11 @@
+{
+  "school": "BFHS",
+  "tsb": null,
+  "updatedNote": "One team for now: everyone on the current roster.",
+  "teams": [
+    { "key": "A", "name": "BFHS", "members": ["ronald-z", "marianne-n", "maddox-h", "elaine-s", "arthur-s", "andrew"], "captain": null, "tsb": false }
+  ],
+  "plans": {},
+  "unrated": {},
+  "past": []
+}

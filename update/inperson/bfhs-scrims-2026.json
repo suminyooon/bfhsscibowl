@@ -1,0 +1,411 @@
+{
+ "slug": "bfhs-scrims-2026",
+ "name": "BFHS scrims (team doc)",
+ "date": "2026-12-15",
+ "practice": true,
+ "weight": 0.5,
+ "format": "counts",
+ "note": "Days 1, 4, 5, 7 and 8 of the BFHS scrim doc (open buzz races with complete counts). Days 2, 3 and 6 had a different format or no tossup total.",
+ "games": [
+  {
+   "id": "bfhs-scrim-day1",
+   "round": "Day 1",
+   "label": "Day 1: MH vs ES (3 rounds, tossups)",
+   "date": "2026-12-15",
+   "teams": [
+    {
+     "name": "Benjamin Franklin (scrim)",
+     "school": true,
+     "score": null
+    },
+    {
+     "name": "Guests",
+     "school": false,
+     "score": null
+    }
+   ],
+   "players": [
+    {
+     "key": "name:Maddox Huang",
+     "name": "MH",
+     "team": 0,
+     "cat": {
+      "other": [
+       13,
+       1,
+       24
+      ]
+     }
+    },
+    {
+     "key": "name:Elaine Sun",
+     "name": "ES",
+     "team": 0,
+     "cat": {
+      "other": [
+       5,
+       2,
+       24
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bfhs-scrim-day4",
+   "round": "Day 4",
+   "label": "Day 4: MOSFET 2025 R7, free-for-all (tossups and open bonuses)",
+   "date": "2026-12-18",
+   "teams": [
+    {
+     "name": "Benjamin Franklin (scrim)",
+     "school": true,
+     "score": null
+    },
+    {
+     "name": "Guests",
+     "school": false,
+     "score": null
+    }
+   ],
+   "players": [
+    {
+     "key": "69c1f99e081cf06514827977",
+     "name": "Achuth",
+     "team": 1,
+     "cat": {
+      "other": [
+       22,
+       0,
+       46
+      ]
+     }
+    },
+    {
+     "key": "name:Ronald Zheng",
+     "name": "Ron",
+     "team": 0,
+     "cat": {
+      "other": [
+       6,
+       2,
+       46
+      ]
+     }
+    },
+    {
+     "key": "name:Marianne Nguyen",
+     "name": "MN",
+     "team": 0,
+     "cat": {
+      "other": [
+       4,
+       0,
+       46
+      ]
+     }
+    },
+    {
+     "key": "name:Maddox Huang",
+     "name": "MH",
+     "team": 0,
+     "cat": {
+      "other": [
+       4,
+       3,
+       46
+      ]
+     }
+    },
+    {
+     "key": "name:Elaine Sun",
+     "name": "ES",
+     "team": 0,
+     "cat": {
+      "other": [
+       1,
+       3,
+       46
+      ]
+     }
+    },
+    {
+     "key": "name:Arthur Stoecker",
+     "name": "AS",
+     "team": 0,
+     "cat": {
+      "other": [
+       0,
+       0,
+       46
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bfhs-scrim-day5",
+   "round": "Day 5",
+   "label": "Day 5: MOSFET 2025 R8, free-for-all (tossups and bossups)",
+   "date": "2026-12-19",
+   "teams": [
+    {
+     "name": "Benjamin Franklin (scrim)",
+     "school": true,
+     "score": 80
+    },
+    {
+     "name": "Guests",
+     "school": false,
+     "score": 52
+    }
+   ],
+   "players": [
+    {
+     "key": "69c1f99e081cf06514827977",
+     "name": "Achuth",
+     "team": 1,
+     "cat": {
+      "other": [
+       13,
+       1,
+       35
+      ]
+     }
+    },
+    {
+     "key": "name:Ronald Zheng",
+     "name": "RZ",
+     "team": 0,
+     "cat": {
+      "other": [
+       5,
+       1,
+       35
+      ]
+     }
+    },
+    {
+     "key": "name:Marianne Nguyen",
+     "name": "MN",
+     "team": 0,
+     "cat": {
+      "other": [
+       2,
+       0,
+       35
+      ]
+     }
+    },
+    {
+     "key": "name:Maddox Huang",
+     "name": "MH",
+     "team": 0,
+     "cat": {
+      "other": [
+       3,
+       2,
+       35
+      ]
+     }
+    },
+    {
+     "key": "name:Elaine Sun",
+     "name": "ES",
+     "team": 0,
+     "cat": {
+      "other": [
+       3,
+       0,
+       35
+      ]
+     }
+    },
+    {
+     "key": "69c1fecb081cf065148279ac",
+     "name": "Abhinav KSK",
+     "team": 1,
+     "cat": {
+      "other": [
+       5,
+       4,
+       35
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bfhs-scrim-day7",
+   "round": "Day 7",
+   "label": "Day 7: vs Collierville (one half, 55 tossups)",
+   "date": "2026-12-21",
+   "teams": [
+    {
+     "name": "Benjamin Franklin (scrim)",
+     "school": true,
+     "score": 170
+    },
+    {
+     "name": "Collierville",
+     "school": false,
+     "score": 198
+    }
+   ],
+   "players": [
+    {
+     "key": "name:Marianne Nguyen",
+     "name": "MN",
+     "team": 0,
+     "cat": {
+      "other": [
+       7,
+       1,
+       55
+      ]
+     }
+    },
+    {
+     "key": "name:Ronald Zheng",
+     "name": "RZ",
+     "team": 0,
+     "cat": {
+      "other": [
+       8,
+       1,
+       55
+      ]
+     }
+    },
+    {
+     "key": "name:Maddox Huang",
+     "name": "MH",
+     "team": 0,
+     "cat": {
+      "other": [
+       4,
+       2,
+       55
+      ]
+     }
+    },
+    {
+     "key": "6a274c0b24079ae2a98e7bea",
+     "name": "Indhraneel",
+     "team": 1,
+     "cat": {
+      "other": [
+       10,
+       0,
+       55
+      ]
+     }
+    },
+    {
+     "key": "x:bfhs-scrims:CHS:crunch and wrapper",
+     "name": "crunch and wrapper",
+     "team": 1,
+     "cat": {
+      "other": [
+       8,
+       6,
+       55
+      ]
+     }
+    },
+    {
+     "key": "x:bfhs-scrims:CHS:Triple T",
+     "name": "Triple T",
+     "team": 1,
+     "cat": {
+      "other": [
+       4,
+       5,
+       55
+      ]
+     }
+    },
+    {
+     "key": "69ffbf25a04dfd0d3cba8f64",
+     "name": "Santhosh",
+     "team": 1,
+     "cat": {
+      "other": [
+       1,
+       0,
+       55
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bfhs-scrim-day8",
+   "round": "Day 8",
+   "label": "Day 8: vs Collierville (first half, tossups and bossups)",
+   "date": "2026-12-22",
+   "teams": [
+    {
+     "name": "Benjamin Franklin (scrim)",
+     "school": true,
+     "score": 96
+    },
+    {
+     "name": "Collierville",
+     "school": false,
+     "score": 38
+    }
+   ],
+   "players": [
+    {
+     "key": "name:Marianne Nguyen",
+     "name": "MN",
+     "team": 0,
+     "cat": {
+      "other": [
+       7,
+       1,
+       27
+      ]
+     }
+    },
+    {
+     "key": "name:Ronald Zheng",
+     "name": "RZ",
+     "team": 0,
+     "cat": {
+      "other": [
+       4,
+       1,
+       27
+      ]
+     }
+    },
+    {
+     "key": "69b4161f51074be782cddc8a",
+     "name": "jaco bell",
+     "team": 1,
+     "cat": {
+      "other": [
+       6,
+       4,
+       27
+      ]
+     }
+    },
+    {
+     "key": "6a68006ed77d211987860e2e",
+     "name": "Jihoon",
+     "team": 1,
+     "cat": {
+      "other": [
+       2,
+       2,
+       27
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
