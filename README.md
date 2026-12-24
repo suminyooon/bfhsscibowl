@@ -8,3 +8,9 @@ Ratings for Benjamin Franklin High School players from isobowl.com premier tourn
 - `update/inperson/`: Rice and the scrim-doc days, as per-player counts.
 - `scrimdoc.json`: the doc's per-day points, shown on player pages.
 - `teams.json`: the team roster for the Teams tab.
+
+## Scrim doc
+
+`doc/build_inputs.py` builds `update/inperson/` from Rice (`doc/rice/`) and the scrim days listed in it;
+`doc/parse_buzz.py` reads the buzz-point tags from an export of the scrim doc into `doc/buzzpoints.json`.
+New scrim days are added from the live doc each Sunday before the 4:30pm update.

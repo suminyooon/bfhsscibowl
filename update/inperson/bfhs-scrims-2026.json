@@ -1,7 +1,7 @@
 {
  "slug": "bfhs-scrims-2026",
  "name": "BFHS scrims (team doc)",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "practice": true,
  "weight": 0.5,
  "format": "counts",
@@ -12,7 +12,7 @@
    "id": "bfhs-scrim-day1",
    "round": "Day 1",
    "label": "Day 1: MH vs ES (3 rounds, tossups)",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "teams": [
     {
      "name": "Benjamin Franklin (scrim)",
@@ -373,7 +373,7 @@
    "id": "bfhs-scrim-day7",
    "round": "Day 7",
    "label": "Day 7: vs Collierville (one half, 55 tossups)",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "teams": [
     {
      "name": "Benjamin Franklin (scrim)",
@@ -583,7 +583,7 @@
    "id": "bfhs-scrim-day8",
    "round": "Day 8",
    "label": "Day 8: vs Collierville (first half, tossups and bossups)",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "teams": [
     {
      "name": "Benjamin Franklin (scrim)",
