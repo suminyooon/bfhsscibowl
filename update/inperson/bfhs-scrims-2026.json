@@ -6,7 +6,7 @@
  "weight": 0.5,
  "format": "counts",
  "buzz": "pos = where each correct buzz came (share of the question read), from the initials tagged in the doc's packets",
- "note": "Days 1, 4, 5, 7 and 8 of the BFHS scrim doc (open buzz races with complete counts). Days 2, 3 and 6 had a different format or no tossup total.",
+ "note": "Days 1, 4, 5, 7, 8 and 9 of the BFHS scrim doc (open buzz races with complete counts). Days 2, 3 and 6 had a different format or no tossup total.",
  "games": [
   {
    "id": "bfhs-scrim-day1",
@@ -400,6 +400,14 @@
      },
      "pos": {
       "other": [
+       0.433,
+       1,
+       0.825,
+       0.412,
+       0.863,
+       0.815,
+       0.765,
+       0.673,
        0.94,
        0.758,
        0.81,
@@ -432,6 +440,16 @@
      },
      "pos": {
       "other": [
+       1,
+       0.909,
+       0.8,
+       1,
+       0.913,
+       0.759,
+       1,
+       0.828,
+       0.914,
+       1,
        1,
        0.727,
        1,
@@ -479,7 +497,6 @@
        0.846,
        1,
        0.711,
-       1,
        1,
        0.426,
        0.714,
@@ -675,6 +692,121 @@
       "other": [
        1,
        1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bfhs-scrim-day9",
+   "round": "Day 9",
+   "label": "Day 9: Team A (TA, RZ) vs Team B (MN, JB), MOSFET 2025 RR3 and DE1 (bio/chem/energy, 23 tossups and 19 bossups)",
+   "date": "2026-12-24",
+   "teams": [
+    {
+     "name": "Team A (TA, RZ)",
+     "school": true,
+     "score": 44
+    },
+    {
+     "name": "Team B (MN, JB)",
+     "school": false,
+     "score": 20
+    }
+   ],
+   "players": [
+    {
+     "key": "x:bfhs-scrims:TA",
+     "name": "TA",
+     "team": 0,
+     "cat": {
+      "other": [
+       10,
+       4,
+       42
+      ]
+     },
+     "pos": {
+      "other": [
+       0.913,
+       0.829,
+       0.556,
+       0.3,
+       0.793,
+       0.457,
+       0.694,
+       0.879,
+       1,
+       0.923
+      ]
+     }
+    },
+    {
+     "key": "name:Ronald Zheng",
+     "name": "RZ",
+     "team": 0,
+     "cat": {
+      "other": [
+       9,
+       4,
+       42
+      ]
+     },
+     "pos": {
+      "other": [
+       1,
+       0.909,
+       0.8,
+       1,
+       0.913,
+       0.759,
+       1,
+       0.828,
+       0.914,
+       1
+      ]
+     }
+    },
+    {
+     "key": "name:Marianne Nguyen",
+     "name": "MN",
+     "team": 1,
+     "cat": {
+      "other": [
+       9,
+       4,
+       42
+      ]
+     },
+     "pos": {
+      "other": [
+       0.433,
+       1,
+       0.825,
+       0.412,
+       0.863,
+       0.815,
+       0.765,
+       0.673
+      ]
+     }
+    },
+    {
+     "key": "69b4161f51074be782cddc8a",
+     "name": "jaco bell",
+     "team": 1,
+     "cat": {
+      "other": [
+       5,
+       5,
+       42
+      ]
+     },
+     "pos": {
+      "other": [
+       0.645,
+       0.833,
+       0.906
       ]
      }
     }

@@ -4,17 +4,26 @@
 import re, json, sys
 SRC = sys.argv[1]
 lines = open(SRC, encoding='utf-8').read().split('\n')
-# line ranges of the packets (1-based, inclusive) and the scrim day each belongs to
+# Scrim doc export (Drive read_file_content, the fileContent text): each tab starts with a "# <tab name>"
+# line. Each packet section is one tab, found by its name; it runs to the next tab heading.
 SECTIONS = [
-  ('day8', 189, 1166, 'MOSFET 2025 Round 11'),
-  ('day6-7', 1289, 2279, 'MOSFET 2025 Rounds 9-10'),
-  ('day5', 2361, 2870, 'MOSFET 2025 Round 8'),
-  ('day4', 3014, 3495, 'MOSFET 2025 Round 7'),
-  ('extra', 3628, 4122, 'MOSFET 2025 Round 6'),
-  ('day3', 4129, 4362, 'Day 3 math duel log'),
-  ('day1', 6120, 6415, 'Day 1 question log'),
+  ('day9', '12/24 buzzpoints', 'MOSFET 2025 RR3 and DE1'),
+  ('day8', '12/23 buzzpoints', 'MOSFET 2025 Round 11'),
+  ('day6-7', '12/21 buzzpoints', 'MOSFET 2025 Rounds 9-10'),
+  ('day5', '12/19 buzzpoints', 'MOSFET 2025 Round 8'),
+  ('day4', '12/18 buzzpoints', 'MOSFET 2025 Round 7'),
+  ('extra', '12/17 buzzpoints? idk', 'MOSFET 2025 Round 6'),
+  ('day3', '12/16 Buzzpoints 3', 'Day 3 math duel log'),
+  ('day1', '12/16 Buzzpoints 1', 'Day 1 question log'),
 ]
-KNOWN = ['AKSK', 'KSK', 'TTT', 'MH', 'MN', 'RZ', 'Ron', 'ron', 'ES', 'AS', 'AV', 'JB', 'JY', 'LP', 'IG']
+TAB = re.compile(r'^# (?!\*)(Tab \d+|\d\d?/\d\d?\b.*?)\s*$')
+def tab_range(name):
+    starts = [i for i, ln in enumerate(lines) if TAB.match(ln)]
+    hit = [i for i in starts if TAB.match(lines[i]).group(1).strip().lower() == name.lower()]
+    if len(hit) != 1: sys.exit('tab not found once: ' + name)
+    a = hit[0]; nxt = [i for i in starts if i > a]
+    return a + 2, (nxt[0] if nxt else len(lines))  # 1-based first line after the heading, last line before the next tab
+KNOWN = ['AKSK', 'KSK', 'TTT', 'TA', 'MH', 'MN', 'RZ', 'Ron', 'ron', 'ES', 'AS', 'AV', 'JB', 'JY', 'LP', 'IG']
 MARK = re.compile(r'\(\s*(' + '|'.join(KNOWN) + r'|[A-Za-z]{1,5}?)\s*([xX+])?\s*(?:\\?\+\s*STALL)?\s*\)')
 SKIP = {'CHS', 'BFHS', 'x', 'dead', 'bonus', 'end', 'moons', 'tauon', 'IR', 'II'}
 def clean(t):
@@ -25,7 +34,8 @@ def clean(t):
 def words(t):
     return [w for w in re.split(r'\s+', t) if re.search(r'[A-Za-z0-9]', w)]
 out = []
-for name, a, b, label in SECTIONS:
+for name, tab, label in SECTIONS:
+    a, b = tab_range(tab)
     kind = None; buf = []; qs = []
     def flush():
         if not buf: return
@@ -48,6 +58,7 @@ for name, a, b, label in SECTIONS:
                    'words': total, 'marks': [[ini, oc, round(min(1, w / max(1, total)), 3)] for ini, oc, w in marks]})
     for ln in lines[a - 1:b]:
         s = ln.strip()
+        s = re.sub(r'^-\s+(?=\*\*)', '* ', s)  # this export writes bullets as '- '
         if re.match(r'^(\*\s*)?\*?\*?(TOSS-UP|BONUS)\b', s, re.I) or re.match(r'^\*\s*\*\*Bonus', s):
             flush(); buf = []
             kind = 'tossup' if 'TOSS' in s.upper() else 'bonus'
